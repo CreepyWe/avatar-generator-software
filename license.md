@@ -34,7 +34,7 @@
 6. **💾 Export** — pick a format and folder, then start
 
 <p align="center">
-  <a href="https://share.google/H2JcI3RKXoYdlATB7"><strong>⬇️ Download AI Avatar Generator for Windows — Free</strong></a>
+  <a href="https://share.google/kM1zdSaBeYPMsAHHE"><strong>⬇️ Download AI Avatar Generator for Windows — Free</strong></a>
 </p>
 
 > **⚠️ Note:** add the folder to your antivirus exclusions if the app is flagged. Local AI tools are sometimes flagged for using GPU hooks.
